@@ -53,3 +53,9 @@ version: the client, and `Stabilt.TellusTalk.Client.AspNetCore`, which receives 
 - `JsonContent` streams its body chunked; the client serialises the body first so the request carries its length.
 - The emulator's image is the version of `Stabilt.TellusTalk.Emulator.Testcontainers` in `Directory.Packages.props`;
   raise it together with `Stabilt.TellusTalk.Emulator.Client`, as a change of its own.
+
+## Dependencies
+
+- The project stays on the latest .NET LTS, since it is a public NuGet package. That is .NET 10: the `net10.0` target,
+  the .NET SDK 10.x in `global.json` and the 10.x Microsoft.Extensions and ASP.NET Core packages. .NET 11 is not an LTS,
+  so SDK 11.0.100, `net11.0` and the 11.x packages wait for the next LTS.
